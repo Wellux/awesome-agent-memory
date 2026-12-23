@@ -3,7 +3,7 @@
   <img alt="Awesome Agent Memory: Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="317 repos" src="https://img.shields.io/badge/repos-317-1B8DBE?style=flat-square"> <img alt="6 categories" src="https://img.shields.io/badge/categories-6-1B8DBE?style=flat-square"> <img alt="3.1M stars combined" src="https://img.shields.io/badge/stars_combined-3.1M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-19" src="https://img.shields.io/badge/updated-2026--12--19-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="317 repos" src="https://img.shields.io/badge/repos-317-1B8DBE?style=flat-square"> <img alt="6 categories" src="https://img.shields.io/badge/categories-6-1B8DBE?style=flat-square"> <img alt="3.2M stars combined" src="https://img.shields.io/badge/stars_combined-3.2M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-23" src="https://img.shields.io/badge/updated-2026--12--23-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">Your AI forgets you every morning. These repos fix that.</h3>
 
@@ -31,22 +31,16 @@ Everything that lets agents remember and look things up: memory layers, coding-a
 **Nächster Schritt:** Fehlt ein Repo? Über [CONTRIBUTING.md](CONTRIBUTING.md) vorschlagen, ein Satz zur Aufgabe genügt; mehr Listen auf [github.com/Wellux](https://github.com/Wellux).
 <!-- onboarding:end -->
 
-## New this week
-
-Starred in the last seven days. Each one also sits in its section below.
-
-- [Mote](https://github.com/mcncarl/Mote) `★ 460` · Keeps coding-agent decisions in searchable Markdown across sessions, versioned in Git. In [Memory for coding agents](#memory-for-coding-agents).
-
 ## Start here
 
 No time for 317 repos? Start with these 4, one per role. Add the rest when you feel the gap.
 
 | Role | Pick | Why |
 |:--|:--|:--|
-| **Parse** | [docling](https://github.com/docling-project/docling) `★ 72.2k` | Turns PDFs, Office files and HTML into clean input for LLMs |
-| **Retrieve** | [ragflow](https://github.com/infiniflow/ragflow) `★ 95.7k` | Full RAG engine that fuses retrieval with agent features |
-| **Remember** | [mem0](https://github.com/mem0ai/mem0) `★ 70.7k` | Drop-in memory layer so agents and apps keep their context |
-| **Research** | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) `★ 31.2k` | Autonomous agent that runs deep research with any LLM provider |
+| **Parse** | [docling](https://github.com/docling-project/docling) `★ 72.3k` | Turns PDFs, Office files and HTML into clean input for LLMs |
+| **Retrieve** | [ragflow](https://github.com/infiniflow/ragflow) `★ 95.8k` | Full RAG engine that fuses retrieval with agent features |
+| **Remember** | [mem0](https://github.com/mem0ai/mem0) `★ 70.9k` | Drop-in memory layer so agents and apps keep their context |
+| **Research** | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) `★ 31.3k` | Autonomous agent that runs deep research with any LLM provider |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/map-dunkel.svg">
@@ -70,12 +64,12 @@ Memory that survives the next session.
 
 ### Memory layers and services
 
-- **[mem0](https://github.com/mem0ai/mem0)** `★ 70.7k` · **Top pick.** Drop-in memory layer that gives AI agents and apps context that persists.
-- **[graphiti](https://github.com/getzep/graphiti)** `★ 33.7k` · **Top pick.** Builds real-time knowledge graphs that serve as memory for AI agents.
-- **[hindsight](https://github.com/hindsightai/hindsight)** `★ 74.9k` · Agent memory system that helps agents learn over time instead of only recalling chat history.
-- **[mempalace](https://github.com/MemPalace/mempalace)** `★ 61k` · Free, open-source AI memory system with ChromaDB storage and an MCP server.
+- **[mem0](https://github.com/mem0ai/mem0)** `★ 70.9k` · **Top pick.** Drop-in memory layer that gives AI agents and apps context that persists.
+- **[graphiti](https://github.com/getzep/graphiti)** `★ 33.8k` · **Top pick.** Builds real-time knowledge graphs that serve as memory for AI agents.
+- **[hindsight](https://github.com/hindsightai/hindsight)** `★ 75.9k` · Agent memory system that helps agents learn over time instead of only recalling chat history.
+- **[mempalace](https://github.com/MemPalace/mempalace)** `★ 61.1k` · Free, open-source AI memory system with ChromaDB storage and an MCP server.
 - **[cognee](https://github.com/topoteretes/cognee)** `★ 34.1k` · Open-source AI memory platform that gives agents persistent long-term memory.
-- **[supermemory](https://github.com/supermemoryai/supermemory)** `★ 32.2k` · Memory and context API and app that agents and apps can self-host or call.
+- **[supermemory](https://github.com/supermemoryai/supermemory)** `★ 32.3k` · Memory and context API and app that agents and apps can self-host or call.
 - **[letta](https://github.com/letta-ai/letta)** `★ 25.8k` · Platform for stateful agents with advanced memory that learn and self-improve over time.
 - **[memvid](https://github.com/memvid/memvid)** `★ 17.5k` · Serverless single-file memory layer for AI agents that replaces complex RAG pipelines.
 - **[memU](https://github.com/NevaMind-AI/memU)** `★ 14.7k` · Personal memory shared across agents, with MCP and agent skills support.
@@ -84,33 +78,33 @@ Memory that survives the next session.
 - **[MemoryBear](https://github.com/SuanmoSuanyangTechnology/MemoryBear)** `★ 10.8k` · Memory layer that equips AI with human-like memory capability.
 - **[honcho](https://github.com/plastic-labs/honcho)** `★ 8.6k` · Memory library for building stateful agents.
 - **[utopia](https://github.com/deeplethe/utopia)** `★ 7.9k` · Open-source enterprise world model built on a bitemporal knowledge graph.
-- **[LongMemory](https://github.com/CaviraOSS/LongMemory)** `★ 4.6k` · Local persistent memory store for LLM apps such as Claude Desktop, Copilot and Codex.
+- **[LongMemory](https://github.com/CaviraOSS/LongMemory)** `★ 4.7k` · Local persistent memory store for LLM apps such as Claude Desktop, Copilot and Codex.
 - **[MemMachine](https://github.com/MemMachine/MemMachine)** `★ 3.1k` · Provides a shared memory layer for AI agents with storage and retrieval.
-- **[agent-memory](https://github.com/tigerless-labs/agent-memory)** `★ 2.9k` · Long-term memory runtime for AI agents that keeps plain Markdown as the source of truth.
+- **[agent-memory](https://github.com/tigerless-labs/agent-memory)** `★ 3k` · Long-term memory runtime for AI agents that keeps plain Markdown as the source of truth.
 - **[memanto](https://github.com/moorcheh-ai/memanto)** `★ 2.5k` · Semantic long-term memory layer for AI agents with multi-agent support.
 - **[MemoryOS](https://github.com/BAI-LAB/MemoryOS)** `★ 1.6k` · Long-term memory layer that personalizes LLM agents across sessions.
 - **[tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol)** `★ 1.5k` · Persistent memory and tamper-evident decision log for AI trading agents, served over MCP.
 - **[nocturne_memory](https://github.com/Dataojitori/nocturne_memory)** `★ 1.5k` · Rollbackable graph-style long-term memory server exposed over MCP for any agent or model.
-- **[leviathan](https://github.com/elstongun/leviathan)** `★ 889` · Single static binary that gives agents deep memory over large datasets of records.
-- **[symbiotic-ai](https://github.com/lout33/symbiotic-ai)** `★ 738` · Personal AI agent that keeps memory in plain Markdown files and challenges your thinking.
-- **[MindOS](https://github.com/GeminiLight/MindOS)** `★ 708` · Shared memory layer that syncs one user's context and notes across all agents.
-- **[memoria](https://github.com/matrixorigin/memoria)** `★ 631` · Memory layer for AI agents with data-integrity checks and persistent long-term context.
+- **[leviathan](https://github.com/elstongun/leviathan)** `★ 890` · Single static binary that gives agents deep memory over large datasets of records.
+- **[symbiotic-ai](https://github.com/lout33/symbiotic-ai)** `★ 737` · Personal AI agent that keeps memory in plain Markdown files and challenges your thinking.
+- **[MindOS](https://github.com/GeminiLight/MindOS)** `★ 711` · Shared memory layer that syncs one user's context and notes across all agents.
+- **[memoria](https://github.com/matrixorigin/memoria)** `★ 632` · Memory layer for AI agents with data-integrity checks and persistent long-term context.
 - **[brainapi2](https://github.com/Lumen-Labs/brainapi2)** `★ 564` · Knowledge-graph-powered AI memory layer that turns unstructured data into structured knowledge.
-- **[cortexdb](https://github.com/liliang-cn/cortexdb)** `★ 551` · AI memory and knowledge graph in one SQLite file, with vectors, RAG and MCP tools in pure Go.
+- **[cortexdb](https://github.com/liliang-cn/cortexdb)** `★ 553` · AI memory and knowledge graph in one SQLite file, with vectors, RAG and MCP tools in pure Go.
 - **[Compartment](https://github.com/MaxFreedomPollard/Compartment)** `★ 470` · Offline encrypted memory layer that stores and retrieves agent memories for any agent.
-- **[selfgraph](https://github.com/hydra-db/selfgraph)** `★ 386` · Builds and queries versioned knowledge graphs that serve as memory for AI agents.
-- **[graph-memory-starter](https://github.com/Glitch-Cat-Club/graph-memory-starter)** `★ 292` · Knowledge-graph memory for assistants on three SQLite tables with one recursive query.
+- **[selfgraph](https://github.com/hydra-db/selfgraph)** `★ 388` · Builds and queries versioned knowledge graphs that serve as memory for AI agents.
+- **[graph-memory-starter](https://github.com/Glitch-Cat-Club/graph-memory-starter)** `★ 293` · Knowledge-graph memory for assistants on three SQLite tables with one recursive query.
 - **[mcp-memory](https://github.com/fellowgeek/mcp-memory)** `★ 225` · MCP server that gives AI persistent long-term memory with SQLite FTS5 search.
 - **[Sibyl-Memory](https://github.com/Sibyl-Labs/Sibyl-Memory)** `★ 201` · File-based long-term memory for AI agents, with SDK, CLI, MCP server and Hermes adapter.
 - **[AutoMemory](https://github.com/HKUDS/AutoMemory)** `★ 32` · Automatically builds the memory an agent needs.
 
 ### Memory for coding agents
 
-- **[claude-mem](https://github.com/thedotmack/claude-mem)** `★ 123.4k` · **Top pick.** Captures what an agent does each session, compresses it and feeds the context into later sessions.
-- **[agentmemory](https://github.com/rohitg00/agentmemory)** `★ 31k` · Persistent memory for AI coding agents across Claude Code, Codex, Cursor, OpenCode and more.
-- **[ai-memory](https://github.com/akitaonrails/ai-memory)** `★ 17.1k` · Long-term memory for agent coding CLIs, with handoff between different agent vendors.
-- **[engram](https://github.com/Gentleman-Programming/engram)** `★ 8.6k` · Persistent memory for coding agents as a Go binary with SQLite, MCP server and CLI.
-- **[basic-memory](https://github.com/basicmachines-co/basic-memory)** `★ 5k` · Local-first Markdown memory over MCP, so you never re-explain your project to your AI.
+- **[claude-mem](https://github.com/thedotmack/claude-mem)** `★ 123.9k` · **Top pick.** Captures what an agent does each session, compresses it and feeds the context into later sessions.
+- **[agentmemory](https://github.com/rohitg00/agentmemory)** `★ 31.1k` · Persistent memory for AI coding agents across Claude Code, Codex, Cursor, OpenCode and more.
+- **[ai-memory](https://github.com/akitaonrails/ai-memory)** `★ 17.3k` · Long-term memory for agent coding CLIs, with handoff between different agent vendors.
+- **[engram](https://github.com/Gentleman-Programming/engram)** `★ 8.7k` · Persistent memory for coding agents as a Go binary with SQLite, MCP server and CLI.
+- **[basic-memory](https://github.com/basicmachines-co/basic-memory)** `★ 5.1k` · Local-first Markdown memory over MCP, so you never re-explain your project to your AI.
 - **[Continuous-Claude-v3](https://github.com/parcadei/Continuous-Claude-v3)** `★ 4k` · Context management for Claude Code using hooks, ledgers and handoffs to keep state.
 - **[memsearch](https://github.com/zilliztech/memsearch)** `★ 3.1k` · Persistent memory layer for AI agents such as Claude Code and Codex, backed by Markdown and Milvus.
 - **[claude-subconscious](https://github.com/letta-ai/claude-subconscious)** `★ 2.9k` · Background agent from Letta that learns from Claude Code sessions and whispers guidance back.
@@ -119,21 +113,21 @@ Memory that survives the next session.
 - **[claude-memory-compiler](https://github.com/coleam00/claude-memory-compiler)** `★ 1.3k` · Gives Claude Code a memory that evolves with the codebase by capturing sessions through hooks.
 - **[OpenContext](https://github.com/0xranx/OpenContext)** `★ 1.3k` · Captures and reuses project knowledge across coding agent CLIs via a desktop GUI.
 - **[claude-code-memory-setup](https://github.com/lucasrosati/claude-code-memory-setup)** `★ 1.1k` · Claude Code setup with Obsidian and Graphify for persistent memory and fewer tokens per session.
-- **[okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** `★ 900` · Git-native persistent memory for AI coding agents with fast in-memory BM25 search.
+- **[okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** `★ 904` · Git-native persistent memory for AI coding agents with fast in-memory BM25 search.
 - **[hippo-memory](https://github.com/kitfunso/hippo-memory)** `★ 809` · Local-first long-term memory shared across coding agents such as Claude Code and Codex.
-- **[Mote](https://github.com/mcncarl/Mote)** `★ 460` · Keeps coding-agent decisions in searchable Markdown across sessions, versioned in Git.
-- **[evolving-agents](https://github.com/EvolvingAgentsLabs/evolving-agents)** `★ 458` · Director agent that plans from CLAUDE.md and memory, delegates to Claude Code and versions lessons.
-- **[Mimir](https://github.com/orneryd/Mimir)** `★ 291` · Open, customizable memory bank with semantic vector search over locally indexed files.
+- **[Mote](https://github.com/mcncarl/Mote)** `★ 466` · Keeps coding-agent decisions in searchable Markdown across sessions, versioned in Git.
+- **[evolving-agents](https://github.com/EvolvingAgentsLabs/evolving-agents)** `★ 459` · Director agent that plans from CLAUDE.md and memory, delegates to Claude Code and versions lessons.
+- **[Mimir](https://github.com/orneryd/Mimir)** `★ 290` · Open, customizable memory bank with semantic vector search over locally indexed files.
 - **[kuato](https://github.com/alexknowshtml/kuato)** `★ 180` · Skill that helps Claude Code and other agents recall what you discussed earlier.
-- **[openmemory](https://github.com/mem0ai/openmemory)** `★ 114` · CLI and TUI that port AI coding sessions across Claude Code, Codex and OpenCode.
+- **[openmemory](https://github.com/mem0ai/openmemory)** `★ 115` · CLI and TUI that port AI coding sessions across Claude Code, Codex and OpenCode.
 - **[spookling-memory](https://github.com/Spookling/spookling-memory)** `★ 10` · Long-term memory plugin for Claude Code and Codex: a never-edited log, dated facts, a timeline.
 - **[ohya](https://github.com/nibzard/ohya)** `★ 2` · Shares near-real-time, local-first memory across coding agents.
 - **[claude-wrap-command](https://github.com/ceoguy/claude-wrap-command)** `★ 1` · Claude Code slash command that closes a session into an Obsidian vault so the next needs no recap.
 
 ### Context layers and stores
 
-- **[OpenViking](https://github.com/volcengine/OpenViking)** `★ 43.8k` · Context database that unifies agent memory, knowledge RAG and skills.
-- **[TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)** `★ 31.5k` · Team-level memory hub for AI agents, built from conversations, docs and code.
+- **[OpenViking](https://github.com/volcengine/OpenViking)** `★ 44k` · Context database that unifies agent memory, knowledge RAG and skills.
+- **[TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)** `★ 31.6k` · Team-level memory hub for AI agents, built from conversations, docs and code.
 - **[trustgraph](https://github.com/trustgraph-ai/trustgraph)** `★ 3.6k` · Governance platform for agents, knowledge and context, built around context graphs.
 - **[ultracontext](https://github.com/ultracontext/ultracontext)** `★ 453` · Open source context layer that auto-captures and shares agents' context everywhere.
 - **[istoria-ai](https://github.com/anaisbetts/istoria-ai)** `★ 1` · TypeScript tool that renders context from your life for AI models.
@@ -148,12 +142,12 @@ Answers grounded in your own documents.
 
 ### RAG engines and platforms
 
-- **[ragflow](https://github.com/infiniflow/ragflow)** `★ 95.7k` · **Top pick.** Open-source RAG engine that fuses retrieval with agent features into a context layer for LLMs.
+- **[ragflow](https://github.com/infiniflow/ragflow)** `★ 95.8k` · **Top pick.** Open-source RAG engine that fuses retrieval with agent features into a context layer for LLMs.
 - **[serviette](https://github.com/pathwaycom/serviette)** `★ 58.6k` · No-code RAG server that keeps answers in sync with changing documents across vector stores.
+- **[WeKnora](https://github.com/Tencent/WeKnora)** `★ 39.9k` · LLM knowledge platform that turns documents into queryable RAG and a reasoning agent.
 - **[quivr](https://github.com/The-Vibe-Company/quivr)** `★ 39.7k` · Engine that turns continuous content streams into search and monitoring with hybrid retrieval.
-- **[WeKnora](https://github.com/Tencent/WeKnora)** `★ 39.7k` · LLM knowledge platform that turns documents into queryable RAG and a reasoning agent.
-- **[RAG-Anything](https://github.com/HKUDS/RAG-Anything)** `★ 25.7k` · All-in-one multimodal RAG framework.
-- **[MaxKB](https://github.com/1Panel-dev/MaxKB)** `★ 23.4k` · Open-source platform for knowledge-base chatbots and agent workflows with RAG and MCP support.
+- **[RAG-Anything](https://github.com/HKUDS/RAG-Anything)** `★ 25.8k` · All-in-one multimodal RAG framework.
+- **[MaxKB](https://github.com/1Panel-dev/MaxKB)** `★ 23.7k` · Open-source platform for knowledge-base chatbots and agent workflows with RAG and MCP support.
 - **[DocsGPT](https://github.com/arc53/DocsGPT)** `★ 18.4k` · Private AI platform for agents, assistants and enterprise search with a built-in agent builder.
 - **[llmware](https://github.com/llmware-ai/llmware)** `★ 14.8k` · Framework for building enterprise RAG pipelines with small, specialized models.
 - **[txtai](https://github.com/neuml/txtai)** `★ 13.9k` · Python framework for embeddings-based semantic search, RAG pipelines and LLM workflows.
@@ -165,23 +159,23 @@ Answers grounded in your own documents.
 - **[dsRAG](https://github.com/D-Star-AI/dsRAG)** `★ 1.6k` · Retrieval engine for RAG over unstructured data.
 - **[ApeRAG](https://github.com/apecloud/ApeRAG)** `★ 1.3k` · GraphRAG platform with multimodal indexing, agents and MCP support, deployable on Kubernetes.
 - **[raglite](https://github.com/superlinear-ai/raglite)** `★ 1.2k` · Python toolkit for retrieval-augmented generation on DuckDB or PostgreSQL.
-- **[rag-api](https://github.com/LibreChat-AI/rag-api)** `★ 934` · ID-based RAG API on FastAPI with LangChain and PostgreSQL pgvector.
+- **[rag-api](https://github.com/LibreChat-AI/rag-api)** `★ 935` · ID-based RAG API on FastAPI with LangChain and PostgreSQL pgvector.
 - **[industrial-general-rag](https://github.com/phoenix-zhou/industrial-general-rag)** `★ 735` · RAG system that combines FAQ matching, intent recognition and dynamic adaptive retrieval.
-- **[haiku.rag](https://github.com/ggozad/haiku.rag)** `★ 685` · Agentic RAG for local document search with hybrid retrieval, reranking and an MCP server.
-- **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** `★ 318` · Local RAG MCP server for Claude Code with hybrid search and cross-encoder reranking.
-- **[RustyRAG](https://github.com/RustyRAG/RustyRAG)** `★ 144` · Rust RAG API with hybrid HNSW dense and BM25 sparse search plus cross-encoder reranking.
+- **[haiku.rag](https://github.com/ggozad/haiku.rag)** `★ 688` · Agentic RAG for local document search with hybrid retrieval, reranking and an MCP server.
+- **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** `★ 319` · Local RAG MCP server for Claude Code with hybrid search and cross-encoder reranking.
+- **[RustyRAG](https://github.com/RustyRAG/RustyRAG)** `★ 143` · Rust RAG API with hybrid HNSW dense and BM25 sparse search plus cross-encoder reranking.
 - **[OpenRag](https://github.com/incidentfox/OpenRag)** `★ 43` · Multi-strategy RAG system that combines RAPTOR hierarchical retrieval with a knowledge graph.
 - **[ollama-rag-reranker](https://github.com/00200200/ollama-rag-reranker)** `★ 13` · Interactive RAG command line with Ollama embeddings, an HNSW index and optional reranking.
 
 ### Graph and reasoning RAG
 
-- **[LightRAG](https://github.com/HKUDS/LightRAG)** `★ 41.2k` · **Top pick.** Simple and fast retrieval-augmented generation over knowledge graphs, from EMNLP 2025.
+- **[LightRAG](https://github.com/HKUDS/LightRAG)** `★ 41.3k` · **Top pick.** Simple and fast retrieval-augmented generation over knowledge graphs, from EMNLP 2025.
 - **[PageIndex](https://github.com/VectifyAI/PageIndex)** `★ 41.4k` · Document index for vectorless, reasoning-based RAG.
-- **[graphrag](https://github.com/microsoft/graphrag)** `★ 37.1k` · Modular graph-based retrieval-augmented generation system from Microsoft.
+- **[graphrag](https://github.com/microsoft/graphrag)** `★ 37.2k` · Modular graph-based retrieval-augmented generation system from Microsoft.
 - **[HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG)** `★ 4.2k` · RAG framework modeled on human long-term memory so LLMs keep integrating new knowledge.
 - **[GraphRAG-Local-UI](https://github.com/severian42/GraphRAG-Local-UI)** `★ 2.3k` · API and apps for running GraphRAG on local LLMs: indexing, prompt tuning, querying and chat.
 - **[raptor](https://github.com/parthsarthi03/raptor)** `★ 1.8k` · Official implementation of RAPTOR, recursive abstractive processing for tree-organized retrieval.
-- **[NexusRAG](https://github.com/LeDat98/NexusRAG)** `★ 540` · Hybrid RAG with vector search, a LightRAG knowledge graph, reranking and Docling parsing.
+- **[NexusRAG](https://github.com/LeDat98/NexusRAG)** `★ 541` · Hybrid RAG with vector search, a LightRAG knowledge graph, reranking and Docling parsing.
 
 ### Chat with your documents
 
@@ -202,10 +196,10 @@ Answers grounded in your own documents.
 
 ### RAG frameworks, research and lists
 
-- **[llama_index](https://github.com/run-llama/llama_index)** `★ 53.3k` · Document processing platform and data framework for building LLM applications.
+- **[llama_index](https://github.com/run-llama/llama_index)** `★ 53.4k` · Document processing platform and data framework for building LLM applications.
 - **[RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)** `★ 30.8k` · Notebook showcase of advanced retrieval-augmented generation techniques.
-- **[all-in-rag](https://github.com/datawhalechina/all-in-rag)** `★ 13.7k` · Full-stack guide to RAG for large language model application development.
-- **[production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** `★ 11.2k` · Course for building a production agentic RAG system.
+- **[all-in-rag](https://github.com/datawhalechina/all-in-rag)** `★ 13.8k` · Full-stack guide to RAG for large language model application development.
+- **[production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** `★ 11.4k` · Course for building a production agentic RAG system.
 - **[agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies)** `★ 4.4k` · Modular agentic RAG built with LangGraph for learning RAG agents.
 - **[bRAG-langchain](https://github.com/bragai/bRAG-langchain)** `★ 4.2k` · Guide to everything you need to build your own RAG application with LangChain.
 - **[FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)** `★ 3.6k` · Python toolkit for efficient RAG research, with benchmarks and datasets.
@@ -240,7 +234,7 @@ The index under every memory.
 
 - **[qdrant](https://github.com/qdrant/qdrant)** `★ 36.1k` · **Top pick.** Vector database and vector search engine written in Rust.
 - **[milvus](https://github.com/milvus-io/milvus)** `★ 46.9k` · Cloud-native vector database for scalable vector similarity search.
-- **[faiss](https://github.com/facebookresearch/faiss)** `★ 42.1k` · Library for efficient similarity search and clustering of dense vectors.
+- **[faiss](https://github.com/facebookresearch/faiss)** `★ 42.2k` · Library for efficient similarity search and clustering of dense vectors.
 - **[pgvector](https://github.com/pgvector/pgvector)** `★ 24.1k` · Open-source vector similarity search for Postgres.
 - **[turbovec](https://github.com/RyanCodrai/turbovec)** `★ 17.6k` · Rust vector index built on TurboQuant, with Python bindings.
 - **[weaviate](https://github.com/weaviate/weaviate)** `★ 17k` · Open-source vector database that stores both objects and vectors.
@@ -259,7 +253,7 @@ The index under every memory.
 - **[qdrant-client](https://github.com/qdrant/qdrant-client)** `★ 1.4k` · Python client for the Qdrant vector search engine.
 - **[sqlite-vector](https://github.com/sqliteai/sqlite-vector)** `★ 1.2k` · Cross-platform extension that adds vector search to embedded SQLite databases.
 - **[VectorDBBench](https://github.com/zilliztech/VectorDBBench)** `★ 1.2k` · Benchmark for comparing the performance and cost-effectiveness of vector databases.
-- **[NornicDB](https://github.com/orneryd/NornicDB)** `★ 948` · Low-latency graph and vector database with temporal MVCC and sub-millisecond HNSW search.
+- **[NornicDB](https://github.com/orneryd/NornicDB)** `★ 949` · Low-latency graph and vector database with temporal MVCC and sub-millisecond HNSW search.
 - **[vector-db-benchmark](https://github.com/qdrant/vector-db-benchmark)** `★ 378` · Framework for benchmarking vector search engines.
 - **[VectorRAG.Net](https://github.com/likeslines-maker/VectorRAG.Net)** `★ 149` · Native .NET vector database library for semantic search and RAG.
 - **[comet](https://github.com/0xnyn/comet)** `★ 133` · Go vector store with hybrid BM25 retrieval and HNSW, IVF or product-quantized indexes.
@@ -272,7 +266,7 @@ The index under every memory.
 - **[Chinese-Word-Vectors](https://github.com/Embedding/Chinese-Word-Vectors)** `★ 12.3k` · Collection of over 100 pretrained Chinese word vectors.
 - **[GloVe](https://github.com/stanfordnlp/GloVe)** `★ 7.2k` · C software and data files for GloVe word vectors.
 - **[text-embeddings-inference](https://github.com/huggingface/text-embeddings-inference)** `★ 5.2k` · Fast inference server for text embedding models.
-- **[mteb](https://github.com/embeddings-benchmark/mteb)** `★ 3.5k` · Benchmark for evaluating embeddings across languages and modalities.
+- **[mteb](https://github.com/embeddings-benchmark/mteb)** `★ 3.6k` · Benchmark for evaluating embeddings across languages and modalities.
 - **[michaelfeil/infinity](https://github.com/michaelfeil/infinity)** `★ 3k` · Serving engine for text embeddings, rerankers, CLIP, CLAP and ColPali models.
 - **[clip-retrieval](https://github.com/rom1504/clip-retrieval)** `★ 2.8k` · Computes CLIP embeddings and builds a retrieval system on top of them.
 - **[wordvectors](https://github.com/Kyubyong/wordvectors)** `★ 2.2k` · Pre-trained word vectors for more than 30 languages.
@@ -281,7 +275,7 @@ The index under every memory.
 - **[EmbedAnything](https://github.com/StarlightSearch/EmbedAnything)** `★ 1.4k` · Rust library for fast embedding inference, ingestion and indexing.
 - **[fastText_multilingual](https://github.com/babylonhealth/fastText_multilingual)** `★ 1.2k` · Multilingual word vectors for 78 languages.
 - **[fastembed-rs](https://github.com/anush008/fastembed-rs)** `★ 1.1k` · Rust library for generating vector embeddings and reranking locally.
-- **[awesome-2vec](https://github.com/MaxwellRebo/awesome-2vec)** `★ 938` · Curated list of 2vec-style embedding models.
+- **[awesome-2vec](https://github.com/MaxwellRebo/awesome-2vec)** `★ 939` · Curated list of 2vec-style embedding models.
 - **[visual-semantic-embedding](https://github.com/ryankiros/visual-semantic-embedding)** `★ 430` · Implementation of an image-sentence embedding method from a visual-semantic embeddings paper.
 - **[vllm-factory](https://github.com/ddickmann/vllm-factory)** `★ 88` · Production inference for encoder models such as ColBERT, GLiNER and ColPali as vLLM plugins.
 - **[open-retrievals](https://github.com/LongxingTan/open-retrievals)** `★ 71` · Toolkit for text embedding, retrieval, reranking and RAG built on Transformers.
@@ -301,14 +295,14 @@ The index under every memory.
 
 ### Semantic and local search
 
-- **[qmd](https://github.com/tobi/qmd)** `★ 32.1k` · **Top pick.** Mini CLI search engine for docs, knowledge bases and meeting notes that runs fully local.
-- **[xerj](https://github.com/xerj-org/xerj)** `★ 27.6k` · Rust search engine and MCP server that indexes code, docs, logs and PDFs for agents.
+- **[qmd](https://github.com/tobi/qmd)** `★ 32.2k` · **Top pick.** Mini CLI search engine for docs, knowledge bases and meeting notes that runs fully local.
+- **[xerj](https://github.com/xerj-org/xerj)** `★ 28k` · Rust search engine and MCP server that indexes code, docs, logs and PDFs for agents.
 - **[LEANN](https://github.com/StarTrail-org/LEANN)** `★ 13.9k` · Private RAG on your personal device with 97% storage savings, from an MLSys 2026 paper.
 - **[DigUp](https://github.com/ARahim3/DigUp)** `★ 7.1k` · On-device search over photos, PDFs, documents, recordings, videos and code by what is in them.
-- **[AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** `★ 6.4k` · Personal librarian agent that finds and organizes files on your computer.
+- **[AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** `★ 6.1k` · Personal librarian agent that finds and organizes files on your computer.
 - **[mgrep](https://github.com/mixedbread-ai/mgrep)** `★ 4.5k` · CLI that semantically greps code, images, PDFs and more.
 - **[constella-desktop](https://github.com/Constella-OS/constella-desktop)** `★ 911` · Privately indexes local files and cloud apps on-device with a vector DB and knowledge graph.
-- **[rag-skill](https://github.com/ConardLi/rag-skill)** `★ 728` · Skill dedicated to retrieval from a local knowledge base.
+- **[rag-skill](https://github.com/ConardLi/rag-skill)** `★ 729` · Skill dedicated to retrieval from a local knowledge base.
 - **[SCM](https://github.com/allenv0/SCM)** `★ 534` · Multimodal visual memory search for macOS built on CLIP, SigLIP 2 and EmbeddingGemma 2.
 - **[dotmd](https://github.com/inventivepotter/dotmd)** `★ 47` · Markdown knowledge base search combining semantic, BM25 keyword and knowledge graph retrieval.
 - **[ShowMe](https://github.com/Simen1331/ShowMe)** `★ 35` · On-device Linux desktop search by what is in your files, a Rust port of DigUp for Omarchy.
@@ -323,11 +317,11 @@ Turn PDFs, pages and screens into knowledge.
 
 ### Document parsers
 
-- **[docling](https://github.com/docling-project/docling)** `★ 72.2k` · **Top pick.** Document parser that gets your documents ready for gen AI.
+- **[docling](https://github.com/docling-project/docling)** `★ 72.3k` · **Top pick.** Document parser that gets your documents ready for gen AI.
 - **[marker](https://github.com/datalab-to/marker)** `★ 41.3k` · **Top pick.** Converts PDF to Markdown and JSON quickly and with high accuracy.
-- **[MinerU](https://github.com/opendatalab/MinerU)** `★ 85.4k` · Converts PDFs and Office documents into LLM-ready markdown and JSON with layout and OCR.
-- **[opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)** `★ 30.5k` · PDF parser that produces AI-ready data and automates PDF accessibility.
-- **[pdf-inspector](https://github.com/firecrawl/pdf-inspector)** `★ 20.4k` · Rust library that classifies PDFs as scanned or text-based and extracts their text.
+- **[MinerU](https://github.com/opendatalab/MinerU)** `★ 85.6k` · Converts PDFs and Office documents into LLM-ready markdown and JSON with layout and OCR.
+- **[opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)** `★ 30.8k` · PDF parser that produces AI-ready data and automates PDF accessibility.
+- **[pdf-inspector](https://github.com/firecrawl/pdf-inspector)** `★ 20.5k` · Rust library that classifies PDFs as scanned or text-based and extracts their text.
 - **[text-extract-api](https://github.com/CatchTheTornado/text-extract-api)** `★ 3.2k` · API that extracts and parses PDF, Word and PowerPoint files using OCR and Ollama models.
 - **[ade-cli](https://github.com/landing-ai/ade-cli)** `★ 2.4k` · Official CLI for Agentic Document Extraction that parses documents into schema-shaped data.
 - **[MarkEverythingDown](https://github.com/RoffyS/MarkEverythingDown)** `★ 348` · Converts PDFs, images, Word, PowerPoint, Excel and notebooks to Markdown with a multimodal LLM.
@@ -335,7 +329,7 @@ Turn PDFs, pages and screens into knowledge.
 
 ### OCR and layout models
 
-- **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** `★ 94.7k` · Converts PDFs and images into structured text for LLMs with OCR and layout models.
+- **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** `★ 94.9k` · Converts PDFs and images into structured text for LLMs with OCR and layout models.
 - **[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)** `★ 35.6k` · Adds a searchable OCR text layer to scanned PDF files.
 - **[LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR)** `★ 16.7k` · Vision transformer that converts images of equations into LaTeX code.
 - **[nougat](https://github.com/facebookresearch/nougat)** `★ 10.1k` · Neural optical understanding model for academic documents.
@@ -346,7 +340,7 @@ Turn PDFs, pages and screens into knowledge.
 - **[Awesome-Scene-Text-Recognition](https://github.com/chongyangtao/Awesome-Scene-Text-Recognition)** `★ 1.7k` · Curated list of resources on scene text localization and recognition.
 - **[OpenOCR](https://github.com/Topdu/OpenOCR)** `★ 1.5k` · Open-source toolkit for general OCR research and applications.
 - **[CPS-OCR-Engine](https://github.com/AstarLight/CPS-OCR-Engine)** `★ 1.1k` · OCR engine from the SYSU DeepDriving Lab.
-- **[Frog](https://github.com/TenderOwl/Frog)** `★ 923` · GNOME app that extracts text from images, videos and QR codes.
+- **[Frog](https://github.com/TenderOwl/Frog)** `★ 924` · GNOME app that extracts text from images, videos and QR codes.
 - **[indra-ocr-wasm](https://github.com/RyanCasas/indra-ocr-wasm)** `★ 15` · Runs the Indra OCR engine in the browser as a WebAssembly port without a server.
 - **[ppu-indra-ocr](https://github.com/PT-Perkasa-Pilar-Utama/ppu-indra-ocr)** `★ 4` · Converts images and PDFs to markdown, text and layout blocks across JavaScript runtimes.
 
@@ -356,8 +350,8 @@ Turn PDFs, pages and screens into knowledge.
 - **[Windrecorder](https://github.com/yuka-friends/Windrecorder)** `★ 4k` · Records your screen in small size so you can search and rewind what you saw.
 - **[rem](https://github.com/jasonjmcghee/rem)** `★ 2.5k` · Records everything you view on your Mac locally and makes it searchable.
 - **[fieldtheory-cli](https://github.com/afar1/fieldtheory-cli)** `★ 2.1k` · CLI that syncs your X bookmarks locally and makes them searchable context for coding agents.
-- **[claude-chat-exporter](https://github.com/agarwalvishal/claude-chat-exporter)** `★ 770` · One-click exporter for Claude.ai chats to Markdown with artifacts and attachments.
-- **[Recap](https://github.com/RecapAI/Recap)** `★ 722` · Open-source, privacy-first macOS app that summarizes meetings with AI.
+- **[claude-chat-exporter](https://github.com/agarwalvishal/claude-chat-exporter)** `★ 773` · One-click exporter for Claude.ai chats to Markdown with artifacts and attachments.
+- **[Recap](https://github.com/RecapAI/Recap)** `★ 723` · Open-source, privacy-first macOS app that summarizes meetings with AI.
 - **[xhs-claude-skills](https://github.com/chenxiachan/xhs-claude-skills)** `★ 440` · Claude Code slash commands that extract Xiaohongshu posts into Obsidian notes.
 - **[everything-capture](https://github.com/agentenatalie/everything-capture)** `★ 45` · Local-first capture of URLs, articles, posts and videos into a personal knowledge base.
 
@@ -371,11 +365,11 @@ Notes that organize themselves and feed your agents.
 
 ### Obsidian with AI
 
-- **[obsidian-skills](https://github.com/obsidianmd/obsidian-skills)** `★ 59.3k` · **Top pick.** Agent skills that teach the Obsidian CLI and open formats such as Markdown, Bases and JSON Canvas.
-- **[claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** `★ 17.2k` · **Top pick.** Obsidian second brain where Claude reads, links and files any source you drop in.
-- **[claudian](https://github.com/YishenTu/claudian)** `★ 16.3k` · Obsidian plugin that embeds Claude Code and Codex as an AI collaborator in your vault.
+- **[obsidian-skills](https://github.com/obsidianmd/obsidian-skills)** `★ 59.7k` · **Top pick.** Agent skills that teach the Obsidian CLI and open formats such as Markdown, Bases and JSON Canvas.
+- **[claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** `★ 17.3k` · **Top pick.** Obsidian second brain where Claude reads, links and files any source you drop in.
+- **[claudian](https://github.com/YishenTu/claudian)** `★ 16.4k` · Obsidian plugin that embeds Claude Code and Codex as an AI collaborator in your vault.
 - **[obsidian-copilot](https://github.com/logancyang/obsidian-copilot)** `★ 8.1k` · Obsidian plugin that runs agents such as OpenCode, Codex and Claude Code inside your vault.
-- **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** `★ 5.7k` · Persistent markdown memory in an Obsidian vault for Claude Code, Codex and other agents.
+- **[obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain)** `★ 5.8k` · Persistent markdown memory in an Obsidian vault for Claude Code, Codex and other agents.
 - **[obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections)** `★ 5.6k` · Obsidian plugin that surfaces related notes and excerpts with embeddings while you write.
 - **[obsidian-mind](https://github.com/breferrari/obsidian-mind)** `★ 5.6k` · Self-organizing Obsidian vault that gives coding agents persistent memory.
 - **[mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian)** `★ 4.6k` · MCP server that connects agents to Obsidian through its REST API plugin.
@@ -390,11 +384,11 @@ Notes that organize themselves and feed your agents.
 - **[smart-second-brain](https://github.com/s2b-dev/smart-second-brain)** `★ 1.4k` · Obsidian plugin adding semantic search, a knowledge graph and a note-aware AI assistant.
 - **[opencode-obsidian](https://github.com/mtymek/opencode-obsidian)** `★ 1.2k` · Obsidian plugin that embeds the OpenCode assistant in the sidebar.
 - **[compass](https://github.com/AgriciDaniel/compass)** `★ 1.1k` · Obsidian vault template with an AI assistant for journaling, planning, habits and tasks.
-- **[ai-memory-vault](https://github.com/jaredrhod/ai-memory-vault)** `★ 770` · Open-source system and templates that turn an Obsidian vault into persistent memory for an AI.
-- **[obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server)** `★ 734` · MCP server to read, write, search and edit Obsidian vault notes, tags and frontmatter.
+- **[ai-memory-vault](https://github.com/jaredrhod/ai-memory-vault)** `★ 771` · Open-source system and templates that turn an Obsidian vault into persistent memory for an AI.
+- **[obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server)** `★ 733` · MCP server to read, write, search and edit Obsidian vault notes, tags and frontmatter.
 - **[personal-os-skills](https://github.com/ArtemXTech/personal-os-skills)** `★ 555` · Claude Code skills for working with an Obsidian vault.
-- **[obsidian-github-copilot](https://github.com/Pierrad/obsidian-github-copilot)** `★ 496` · Obsidian plugin that bridges your vault to GitHub Copilot for chat and completion.
-- **[katmer-code](https://github.com/hkcanan/katmer-code)** `★ 480` · Multi-provider AI sidebar for Obsidian covering Claude, Gemini, Codex and Antigravity.
+- **[obsidian-github-copilot](https://github.com/Pierrad/obsidian-github-copilot)** `★ 494` · Obsidian plugin that bridges your vault to GitHub Copilot for chat and completion.
+- **[katmer-code](https://github.com/hkcanan/katmer-code)** `★ 481` · Multi-provider AI sidebar for Obsidian covering Claude, Gemini, Codex and Antigravity.
 - **[claude-obsidian-assistant](https://github.com/nemocake/claude-obsidian-assistant)** `★ 476` · Starter Obsidian vault wired for Claude Code so Claude can manage your notes.
 - **[obsidian-mcp-plugin](https://github.com/aaronsb/obsidian-mcp-plugin)** `★ 471` · Obsidian plugin that runs an MCP server giving AI tools direct vault access.
 - **[Obsidian-CLI-skill](https://github.com/pablo-mano/Obsidian-CLI-skill)** `★ 469` · Skill that teaches Claude Code and other agents to work with Obsidian from the command line.
@@ -405,8 +399,8 @@ Notes that organize themselves and feed your agents.
 - **[claude-canvas](https://github.com/AgriciDaniel/claude-canvas)** `★ 309` · Claude-driven visual production in Obsidian Canvas: slides, flowcharts, mood boards and graphs.
 - **[second-brain](https://github.com/bradautomates/second-brain)** `★ 241` · Git-tracked Obsidian vault run by Claude Code that captures notes and gathers context.
 - **[obsidian-knowledge-agent](https://github.com/Michael-OvO/obsidian-knowledge-agent)** `★ 203` · Agent pipeline that turns PDFs, slides and papers into structured Obsidian study notes.
-- **[claude-adhd-skills](https://github.com/ravila4/claude-adhd-skills)** `★ 177` · Claude Code skills and hooks for Obsidian journaling, time nudges and staying organized.
-- **[obsidian-gpt](https://github.com/jmilldotdev/obsidian-gpt)** `★ 120` · Obsidian plugin that gets language model completions through OpenRouter.
+- **[claude-adhd-skills](https://github.com/ravila4/claude-adhd-skills)** `★ 179` · Claude Code skills and hooks for Obsidian journaling, time nudges and staying organized.
+- **[obsidian-gpt](https://github.com/jmilldotdev/obsidian-gpt)** `★ 119` · Obsidian plugin that gets language model completions through OpenRouter.
 - **[autograph](https://github.com/smixs/autograph)** `★ 82` · Schema-as-code memory for AI agents in Obsidian with typed cards, entity dedup and link repair.
 - **[dots-second-brain](https://github.com/AgriciDaniel/dots-second-brain)** `★ 7` · Source-backed Obsidian second brain for a personal agent running on OpenAI dots.
 - **[plaude-api](https://github.com/jgatlit/plaude-api)** `★ 4` · Pipeline that ingests Plaud notes into an Obsidian vault and reclassifies them with an LLM.
@@ -417,11 +411,11 @@ Notes that organize themselves and feed your agents.
 - **[llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent)** `★ 3.8k` · Self-maintaining personal knowledge base that Claude, Codex or Gemini builds from your sources.
 - **[second-brain-os](https://github.com/undefined-ui/second-brain-os)** `★ 1.7k` · Self-maintaining AI second brain with a guide, starter vault, agent skills and scripts.
 - **[COG-second-brain](https://github.com/huytieu/COG-second-brain)** `★ 1.6k` · Self-evolving second brain with 35 AI skills, 10 agents and a people CRM.
-- **[GD4AI/obsidian-llm-wiki](https://github.com/GD4AI/obsidian-llm-wiki)** `★ 908` · Obsidian plugin that turns notes and PDFs into a linked, LLM-powered knowledge base.
-- **[obsidian-llm-wiki-local](https://github.com/kytmanov/obsidian-llm-wiki-local)** `★ 861` · Local Karpathy-style LLM wiki that turns Markdown notes into a linked Obsidian wiki with Ollama.
-- **[okf-skills](https://github.com/ekar-is/okf-skills)** `★ 469` · Claude Code toolkit to author, validate and visualize Open Knowledge Format bundles.
-- **[llm-wikid](https://github.com/shannhk/llm-wikid)** `★ 438` · Karpathy-style LLM knowledge base for Obsidian, built by running Claude Code.
-- **[llm-wiki](https://github.com/tonbistudio/llm-wiki)** `★ 278` · Open-source template for LLM-powered knowledge bases in Karpathy's LLM Wiki pattern.
+- **[GD4AI/obsidian-llm-wiki](https://github.com/GD4AI/obsidian-llm-wiki)** `★ 918` · Obsidian plugin that turns notes and PDFs into a linked, LLM-powered knowledge base.
+- **[obsidian-llm-wiki-local](https://github.com/kytmanov/obsidian-llm-wiki-local)** `★ 863` · Local Karpathy-style LLM wiki that turns Markdown notes into a linked Obsidian wiki with Ollama.
+- **[okf-skills](https://github.com/ekar-is/okf-skills)** `★ 470` · Claude Code toolkit to author, validate and visualize Open Knowledge Format bundles.
+- **[llm-wikid](https://github.com/shannhk/llm-wikid)** `★ 439` · Karpathy-style LLM knowledge base for Obsidian, built by running Claude Code.
+- **[llm-wiki](https://github.com/tonbistudio/llm-wiki)** `★ 277` · Open-source template for LLM-powered knowledge bases in Karpathy's LLM Wiki pattern.
 - **[ai-research-os-workshop](https://github.com/iusztinpaul/ai-research-os-workshop)** `★ 190` · Workshop on a second brain as research memory that agents keep up to date, with code.
 - **[songzhuozhu/obsidian-llm-wiki](https://github.com/songzhuozhu/obsidian-llm-wiki)** `★ 122` · Turns an LLM into a wiki maintainer for Obsidian, inspired by Karpathy's LLM Wiki.
 - **[beyond-the-token-bottleneck](https://github.com/CompleteTech-LLC-AI-Research/beyond-the-token-bottleneck)** `★ 42` · Obsidian wiki of research notes on latent-space reasoning and inter-agent communication.
@@ -431,15 +425,15 @@ Notes that organize themselves and feed your agents.
 
 ### AI notebooks and knowledge apps
 
-- **[open-notebook](https://github.com/lfnovo/open-notebook)** `★ 43k` · **Top pick.** Open-source implementation of NotebookLM with more flexibility and features.
+- **[open-notebook](https://github.com/lfnovo/open-notebook)** `★ 43.1k` · **Top pick.** Open-source implementation of NotebookLM with more flexibility and features.
 - **[khoj](https://github.com/khoj-ai/khoj)** `★ 38.5k` · Self-hostable AI second brain that answers from the web or your docs and runs custom agents.
-- **[SurfSense](https://github.com/MODSetter/SurfSense)** `★ 17.5k` · Self-hosted NotebookLM-style workspace where an AI agent researches and edits your documents.
-- **[note-gen](https://github.com/codexu/note-gen)** `★ 13.1k` · Local-first Markdown note app that uses AI to organize captured notes into a knowledge base.
-- **[second-brain-starter](https://github.com/coleam00/second-brain-starter)** `★ 939` · Claude Code skill that writes a personalized PRD for building your own AI second brain.
-- **[agent-second-brain](https://github.com/smixs/agent-second-brain)** `★ 528` · Always-on second brain that turns Telegram voice notes into linked knowledge in Obsidian.
+- **[SurfSense](https://github.com/MODSetter/SurfSense)** `★ 17.6k` · Self-hosted NotebookLM-style workspace where an AI agent researches and edits your documents.
+- **[note-gen](https://github.com/codexu/note-gen)** `★ 13.2k` · Local-first Markdown note app that uses AI to organize captured notes into a knowledge base.
+- **[second-brain-starter](https://github.com/coleam00/second-brain-starter)** `★ 946` · Claude Code skill that writes a personalized PRD for building your own AI second brain.
+- **[agent-second-brain](https://github.com/smixs/agent-second-brain)** `★ 542` · Always-on second brain that turns Telegram voice notes into linked knowledge in Obsidian.
 - **[NotebookMLX](https://github.com/johnmai-dev/NotebookMLX)** `★ 358` · Open-source NotebookLM on MLX, ported from NotebookLlama.
-- **[ai-second-brain](https://github.com/charlie947/ai-second-brain)** `★ 274` · Builds a searchable second brain from ChatGPT, Claude and research history, Karpathy-style.
-- **[OpenOnyx](https://github.com/OpenOnyx/OpenOnyx)** `★ 149` · Local-first, AI-assisted knowledge workspace for Markdown vaults.
+- **[ai-second-brain](https://github.com/charlie947/ai-second-brain)** `★ 276` · Builds a searchable second brain from ChatGPT, Claude and research history, Karpathy-style.
+- **[OpenOnyx](https://github.com/OpenOnyx/OpenOnyx)** `★ 150` · Local-first, AI-assisted knowledge workspace for Markdown vaults.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -452,45 +446,45 @@ Agents that read the web, run experiments and write up what they find.
 ### Deep research and answer engines
 
 - **[storm](https://github.com/stanford-oval/storm)** `★ 32.1k` · **Top pick.** LLM-powered system that researches a topic and writes a full-length report with citations.
-- **[gpt-researcher](https://github.com/assafelovic/gpt-researcher)** `★ 31.2k` · **Top pick.** Autonomous agent that conducts deep research on any data using any LLM provider.
-- **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** `★ 85.7k` · Agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web.
+- **[gpt-researcher](https://github.com/assafelovic/gpt-researcher)** `★ 31.3k` · **Top pick.** Autonomous agent that conducts deep research on any data using any LLM provider.
+- **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** `★ 86.9k` · Agent skill that researches a topic across Reddit, X, YouTube, HN, Polymarket and the web.
 - **[Vane](https://github.com/ItzCrazyKns/Vane)** `★ 38.6k` · Self-hosted AI answering engine that searches the web through SearXNG.
 - **[deep-research](https://github.com/dzhng/deep-research)** `★ 20k` · Research assistant that combines search, web scraping and LLMs for iterative deep research.
-- **[local-deep-research](https://github.com/LearningCircuit/local-deep-research)** `★ 9.8k` · Deep research tool that works with local and cloud LLMs and many search sources.
+- **[local-deep-research](https://github.com/LearningCircuit/local-deep-research)** `★ 9.9k` · Deep research tool that works with local and cloud LLMs and many search sources.
 - **[morphic](https://github.com/miurla/morphic)** `★ 9.4k` · AI-powered search engine with a generative UI.
-- **[hyperresearch](https://github.com/jordan-gibbs/hyperresearch)** `★ 5.4k` · Turns Claude Code or Codex into a deep research agent that gathers and synthesizes web sources.
+- **[hyperresearch](https://github.com/jordan-gibbs/hyperresearch)** `★ 5.5k` · Turns Claude Code or Codex into a deep research agent that gathers and synthesizes web sources.
 - **[llm-answer-engine](https://github.com/developersdigest/llm-answer-engine)** `★ 5k` · Perplexity-inspired answer engine built on LLMs.
 - **[Gemini-Search](https://github.com/ammaarreshi/Gemini-Search)** `★ 2.1k` · Perplexity-style AI search engine clone built with Gemini 2.0 Flash and grounding.
 - **[rag-search](https://github.com/thinkany-ai/rag-search)** `★ 1.2k` · RAG search API from thinkany.ai for building an AI search engine.
 
 ### Autoresearch and AI scientists
 
-- **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** `★ 102.6k` · **Top pick.** AI agents run research on single-GPU nanochat training automatically.
-- **[math](https://github.com/openai/math)** `★ 21.4k` · Manuscripts and proof artifacts on open math problems, some in Lean, from an internal OpenAI model.
-- **[Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** `★ 21.1k` · Markdown-only skills for autonomous ML research with a cross-model review loop.
-- **[RD-Agent](https://github.com/microsoft/RD-Agent)** `★ 15.8k` · Agent that automates research and development work in data science and AI.
+- **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** `★ 102.8k` · **Top pick.** AI agents run research on single-GPU nanochat training automatically.
+- **[math](https://github.com/openai/math)** `★ 22k` · Manuscripts and proof artifacts on open math problems, some in Lean, from an internal OpenAI model.
+- **[Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** `★ 21.2k` · Markdown-only skills for autonomous ML research with a cross-model review loop.
+- **[RD-Agent](https://github.com/microsoft/RD-Agent)** `★ 15.9k` · Agent that automates research and development work in data science and AI.
 - **[AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)** `★ 15.1k` · Autonomous, self-evolving research system that takes an idea through to a paper.
-- **[OpenResearch](https://github.com/alphaXiv/OpenResearch)** `★ 8.9k` · Local-first harness and workspace that turns coding agents into research agents.
+- **[OpenResearch](https://github.com/alphaXiv/OpenResearch)** `★ 9k` · Local-first harness and workspace that turns coding agents into research agents.
 - **[AgentLaboratory](https://github.com/SamuelSchmidgall/AgentLaboratory)** `★ 6k` · End-to-end autonomous research workflow that assists a human researcher.
 - **[EvoScientist](https://github.com/EvoScientist/EvoScientist)** `★ 5.1k` · Self-evolving AI scientists for vibe research.
 - **[PRAXIST](https://github.com/sapientinc/PRAXIST)** `★ 4k` · Autonomous research system for measurable, computer-executable research.
 - **[EvoMap/AutoResearch](https://github.com/EvoMap/AutoResearch)** `★ 2.5k` · Research agents that take an idea to paper-ready evidence.
 - **[autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx)** `★ 1.9k` · Apple Silicon MLX port of Karpathy's autoresearch for autonomous AI research loops on a Mac.
 - **[Claw-AI-Lab](https://github.com/Claw-AI-Lab/Claw-AI-Lab)** `★ 1.2k` · Multi-agent research platform that builds a full AI research lab from a single prompt.
-- **[PaperOrchestra](https://github.com/Ar9av/PaperOrchestra)** `★ 847` · Skill-based implementation of Google's PaperOrchestra, an automated research paper writer.
-- **[autoreason](https://github.com/NousResearch/autoreason)** `★ 611` · Autoresearch method adapted to subjective domains.
+- **[PaperOrchestra](https://github.com/Ar9av/PaperOrchestra)** `★ 852` · Skill-based implementation of Google's PaperOrchestra, an automated research paper writer.
+- **[autoreason](https://github.com/NousResearch/autoreason)** `★ 612` · Autoresearch method adapted to subjective domains.
 - **[EinsteinArena-new-SOTA](https://github.com/togethercomputer/EinsteinArena-new-SOTA)** `★ 128` · Improved bounds on open math problems, found purely by AI agents.
-- **[faberon](https://github.com/sevren-ai/faberon)** `★ 38` · Autonomous ML harness that proposes experiments, runs training jobs and picks what to try next.
+- **[faberon](https://github.com/sevren-ai/faberon)** `★ 39` · Autonomous ML harness that proposes experiments, runs training jobs and picks what to try next.
 
 <sub><a href="#contents">back to contents</a></sub>
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,512 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
-| **[awesome-agent-os](https://github.com/Wellux/awesome-agent-os)** | Personal agents and the ecosystems around them: OpenClaw, Hermes, DeepSeek Harness, cockpits, company OS and devices. | 492 |
+| **[awesome-agent-os](https://github.com/Wellux/awesome-agent-os)** | Personal agents and the ecosystems around them: OpenClaw, Hermes, DeepSeek Harness, cockpits, company OS and devices. | 491 |
 | **[awesome-coding-agents](https://github.com/Wellux/awesome-coding-agents)** | Claude Code, Codex, OpenCode, Pi and Herdr with setups, parallel sessions, loops, code context, usage and guides. | 544 |
 | **[awesome-agent-skills](https://github.com/Wellux/awesome-agent-skills)** | Skill libraries, SKILL.md tooling, subagents, rules files, prompts and system prompts. | 245 |
 | **[awesome-mcp-connectors](https://github.com/Wellux/awesome-mcp-connectors)** | MCP servers, gateways, connectors, agent CLIs, browser and computer use and web data that give agents hands. | 276 |
@@ -510,7 +504,7 @@ Every list comes from the same 7,513 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-19. 14 archived repos are left out.
+Star counts as of 2026-12-23. 14 archived repos are left out.
 
 ## Contribute
 
